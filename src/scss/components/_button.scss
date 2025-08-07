@@ -1,0 +1,61 @@
+@use 'base/variables' as v;
+@use 'base/mixins' as m;
+
+.cta-button {
+    @include m.boton(v.$primary, v.$white, v.$primary_soft, 1rem, 1rem);
+    display: inline-block;
+}
+
+.code {
+    @include m.boton(v.$secondary, v.$white, v.$secondary_dark, 1rem, 1rem);
+    display: inline-block;
+}
+
+.boton-login {
+    @include m.boton(v.$primary, v.$white, v.$primary_soft, 1rem, 1rem);
+    margin-top: 5rem;
+    width: 100%;
+}
+
+.boton-register {
+    text-align: center;
+    @include m.boton(v.$secondary, v.$white, v.$secondary_dark, 1rem, 1rem);
+    margin-top: 1rem;
+    width: 100%;
+}
+
+.filter-container {
+    display: flex;
+    justify-content: end;
+    align-items: center;    
+    gap: 5px;
+    margin: 20px auto;
+    max-width: 1400px;
+}
+
+.filter-container select {
+    font-size: 1.5rem;    
+    padding: 2px;
+    background-color: #2f1741;
+    border: 1px solid #ca84ff;
+    color: v.$white;
+    cursor: pointer;
+}
+
+.filter-container button {
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+    color: #ca84ff; /* Mantiene el color del texto */
+    font: inherit;  /* Mantiene la fuente del texto */
+    cursor: pointer; /* Opcional: añade un cursor de mano al pasar sobre el botón */
+  }
+
+.filter-container button:hover {
+    color: v.$violet;
+}
+
+.filter-container p {
+    color: v.$info;
+}

@@ -1,0 +1,15 @@
+@use 'base/variables' as v;
+@use 'base/mixins' as m;
+
+.search-container {
+    .search {
+        all: unset;
+        height: 3rem;
+        width: 30rem;
+        padding: 0 1rem;
+        background-color: #3b4252; /* Fondo en modo oscuro */
+        color: #eee; /* Texto en modo oscuro */
+        border: 1px solid #555d6e;
+        border-radius: 2rem;
+    }
+}

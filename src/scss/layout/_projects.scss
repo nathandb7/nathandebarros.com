@@ -1,0 +1,66 @@
+@use 'base/variables' as v;
+@use 'base/mixins' as m;
+
+.projects {
+    padding: v.$separacion 0;
+    background-color: v.$dark_light;
+
+    h2 {
+        color: v.$primary;
+    }
+
+    .container {
+        @include m.grid(1, 2rem);
+
+        .project {
+            text-align: center;
+            padding: 5rem 3rem;
+            border: 0.1rem solid rgba(255, 255, 255, 0.1);
+            filter: grayscale(0%);
+            transition: all 0.5s ease-in-out;
+
+            h3 {
+                font-size: 2.5rem;
+                margin: 2rem 0 0 0;
+            }
+
+            .project-info {
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                height: 20rem;
+            }
+
+            &:hover {
+                border: 1px solid v.$white;
+                transform: scale(1.05);
+                filter: grayscale(0%);
+            }
+        }
+    }
+    @include m.tablet {
+        .container {
+            @include m.grid(2, 2rem);
+        }
+    }
+
+    @include m.desktop {
+        .container {
+            @include m.grid(3, 2rem);
+
+            .project {
+                filter: grayscale(80%);
+            }
+        }
+    }
+}
+
+.msg {
+    grid-column: 1 / -1; /* Ocupa desde la columna 1 hasta la última columna */
+    padding: 20px;
+    text-align: center;
+
+    p {
+        color: v.$violet;
+    }
+}

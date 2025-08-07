@@ -1,0 +1,55 @@
+@use 'base/variables' as v;
+@use 'base/mixins' as m;
+
+.contact {
+    h2 {
+        margin-bottom: v.$separacion;
+    }
+    .contact-list {
+        margin-bottom: v.$separacion;
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;    
+        align-items: center;
+
+        li {            
+            margin-bottom: 2rem;            
+            transition: all 0.3s ease-in-out;
+            a {
+                font-size: 2rem;
+            }
+
+            &:hover {
+                transform: scale(1.1);
+                
+                a {
+                    color: v.$violet;
+                }
+            }
+        }
+
+    }
+    .end-banner {
+        position: relative;
+        height: 30vh;
+        background-image: url('../img/heroimg.jpg');
+        background-position: center;
+        background-size: cover;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+    }
+
+    @include m.desktop {
+        .contact-list {
+            flex-direction: row;
+            justify-content: space-around;    
+    
+            li {            
+                margin-bottom: 0;
+            }
+        }
+    }
+}

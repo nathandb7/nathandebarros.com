@@ -1,0 +1,65 @@
+@use 'base/variables' as v;
+@use 'base/mixins' as m;
+
+.blog {
+    background-color: v.$dark_light;
+    min-height: 94vh;
+}
+
+.blog-nav {
+    margin: 10rem auto 0 auto;
+    width: 100%;
+    background-color: v.$primary_dark;
+
+    ul {
+        padding: 2rem 5rem;
+        list-style: none;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+}
+
+.content {
+    .container {
+        @include m.grid(3, 0)
+    }
+    .entries {
+        background-color: v.$primary_dark;
+        padding: 1rem;
+        grid-column: 1 / 3;
+        grid-row: 1; 
+        .entry {        
+            margin: 1rem 0;
+            display: flex;   
+            background-color: v.$blackOverlay;
+            padding: 1rem;
+            transition: transform 0.3s ease; /* Efecto de hover */
+            .info { 
+                width: 100%;
+                margin: 0 2rem;
+                h2 {
+                    text-align: left;
+                    font-size: 2.5rem;
+                }
+                p {
+                    font-size: 1.6rem;
+                }
+            }
+            img {
+                height: 20rem;
+                width: fit-content;
+                border: 1px solid #ddd; /* Borde */
+            }
+            
+            &:hover {
+                transform: scale(1.01); /* Aumentar tamaño al pasar el ratón */
+            }
+        }
+    }
+
+    .sidebar {
+        background-color: v.$blackOverlay;
+        height: 100%;
+    }
+}

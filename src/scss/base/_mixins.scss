@@ -1,0 +1,58 @@
+@use 'variables' as v;
+
+/** Media Queries **/
+@mixin telefono {
+    @media (min-width: v.$telefono) {
+        @content;
+    }
+}
+@mixin tablet {
+    @media (min-width: v.$tablet) {
+        @content;
+    }
+}
+@mixin desktop {
+    @media (min-width: v.$desktop) {
+        @content;
+    }
+}
+
+
+@mixin boton($bgColor, $colorTexto, $bgHover, $p-1, $p-2) {
+    background-color: $bgColor;
+    color: $colorTexto;    
+    padding: $p-1 $p-2;
+    border: none;
+    border-radius: 0.5rem;
+    text-decoration: none;
+    font-size: 1.8rem;
+    display: block;
+    margin: 0 auto;
+    transition: all 0.3s ease;
+    
+    &:hover {
+        background-color: $bgHover;
+        cursor: pointer;
+        font-weight: v.$bold;
+    }
+}
+
+@mixin grid($columnas, $espaciado ) {
+    display: grid;
+    gap: $espaciado;
+    grid-template-columns: repeat($columnas, 1fr);
+}
+
+@mixin overlay-oscuro {
+    &::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.5);
+        pointer-events: none;
+        z-index: 1;
+    }
+}

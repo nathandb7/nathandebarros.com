@@ -1,0 +1,45 @@
+@use 'base/variables' as v;
+@use 'base/mixins' as m;
+/* Estilos del modal */
+.modal {
+    display: none; /* Ocultar por defecto */
+    position: fixed; /* Quedarse en su lugar */
+    z-index: 3; /* Situarse encima de todo */
+    left: 0;
+    top: 0;
+    width: 100%; /* Ancho completo */
+    height: 100%; /* Altura completa */
+    overflow: auto; /* Habilitar scroll si es necesario */
+    background-color: v.$blackOverlay;
+  }
+  
+  /* Contenido del modal */
+  .modal-content {
+    background-color: black;
+    margin: 10rem auto; /* 15% desde arriba y centrado */
+    padding: 5rem;
+    border: 1px solid v.$violet_dark;
+    width:fit-content; /* Podrías cambiar esto a lo que prefieras */
+    height: 72rem;
+    
+    @include m.desktop {
+      width: 100rem; /* Podrías cambiar esto a lo que prefieras */
+      height: 72rem;
+    }
+  }
+  
+  /* Botón para cerrar */
+  .close {
+    color: v.$white;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+  }
+  
+  .close:hover,
+  .close:focus {
+    color: v.$violet;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  

@@ -1,0 +1,1 @@
+function menu(){const e=document.querySelector(".menu-toggle"),n=document.querySelector(".nav-links");e.addEventListener("click",(function(){n.classList.toggle("active")}))}

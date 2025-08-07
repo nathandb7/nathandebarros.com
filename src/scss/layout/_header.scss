@@ -1,0 +1,106 @@
+@use 'base/variables' as v;
+@use 'base/mixins' as m;
+
+.hero {
+    position: relative;
+    height: 100vh;
+    background-image: url('../img/developer.jpg');
+    // background-image: url('../img/background.jpg');
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    text-shadow: 0px 5px 11px rgba(0, 0, 0, 0.3);
+
+    h2 {
+        font-size: 2.8rem;
+    }
+
+    p {
+        margin: 0.5rem;
+        font-weight: 200;        
+    }
+
+
+    .container {
+        flex-direction: column;
+        max-width: 100%;
+        position: relative;
+        text-align: center; /* Alinear el contenido horizontalmente */
+        align-items: center;
+        justify-content: center;
+        gap: 5rem;
+        z-index: 2;
+    }
+
+    .contact-list {        
+        padding: 0;
+        list-style: none;
+        display: flex;
+        justify-content: space-around;
+        font-size: 2.3rem;
+        i {
+            color: white;
+            &:hover {
+                color: v.$violet;
+            }
+        }
+    }
+
+    img {
+        width: 200px;
+        box-shadow: 0px 5px 11px rgba(0, 0, 0, 0.3);
+        transition: transform 0.3s ease-in-out;
+        &:hover {
+            transform: scale(1.03);
+        }
+    }
+    
+    #overlay {
+        position: absolute;
+        top: 100%;
+        left: 50%; /* Centrar horizontalmente */
+        transform: translate(-50%, -10%);
+        z-index: 2;
+        width: 70rem; /* Ajusta el ancho de la imagen */
+        height: auto; /* Autoajuste de la altura */
+    }
+      
+    
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+            width: 80rem;
+        }
+        to {
+            opacity: 1;
+        }
+    }
+    
+    .overlay-visible {
+        animation: fadeIn 2s ease forwards;
+    }
+    
+    @include m.desktop { 
+        h1 {
+            font-size: 4rem;
+            margin: 0 0 1.3rem 0;
+        }
+        .container {
+            display: flex;
+            flex-direction: row;
+        }
+    
+        #overlay {
+            width: 70rem; /* Ajusta el ancho de la imagen */
+            transform: translate(-50%, -70%);
+        }
+     }
+    
+     #particles-js {
+        position: absolute;
+        z-index: 0;
+        width: 100%;
+     }
+}

@@ -1,0 +1,42 @@
+.animated-image {
+    opacity: 0; /* Inicialmente oculta la imagen */
+    animation: slideAndFade 1.1s ease-in-out forwards; /* Aplica la animación */
+}
+
+@keyframes slideAndFade {
+    0% {
+        transform: translateX(30%) translateY(-5%) scale(0.5);
+        opacity: 0; /* Inicialmente transparente */
+    }
+    100% {
+        transform: translateX(0) translateY(0); /* Termina en su posición original */
+        opacity: 1; /* Totalmente visible */
+    }
+}
+
+/* Asegura una transición suave al desplazarse */
+html {
+    scroll-behavior: smooth;
+  }
+  
+  @keyframes myAnim {
+	0% {
+		opacity: 0;
+		transform: translateY(50px);
+	}
+
+	100% {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+.animado {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: opacity 2s ease, transform 2s ease;
+}
+
+.animado.active {
+    animation: myAnim 2s ease 0s 1 normal forwards;
+}

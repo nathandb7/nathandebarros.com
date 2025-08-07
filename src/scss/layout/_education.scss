@@ -1,0 +1,118 @@
+@use 'base/variables' as v;
+@use 'base/mixins' as m;
+
+.education {
+    padding: v.$separacion 0;
+
+    h2 {
+        color: v.$primary;
+    }
+
+    h3 {
+        font-size: 2rem;
+    }
+
+    .container {
+        max-width: 140rem;
+        .education-grid {
+            @include m.grid(1, 2rem);
+
+            .education-container {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
+
+                border-radius: 10rem;
+                height: 40rem;
+                padding: 2.5rem;
+
+                background: linear-gradient(to right, v.$dark, v.$violet_dark);
+                position: relative;
+                overflow: hidden;
+
+                &:before {
+                    content: "";
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                    width: 100%;
+                    height: 100%;
+                    background: linear-gradient(to right, v.$violet, v.$violet_dark);
+                    opacity: 0;
+                    transition: opacity 0.9s ease;
+                }
+
+                &:hover:before {
+                    opacity: 1;
+                }
+
+
+                h3,
+                p {
+                    z-index: 2;
+                    margin: 0.5rem
+                }
+            }
+        }
+    }
+
+    @include m.desktop {
+        padding: v.$separacion 0;
+
+        h2 {
+            color: v.$primary;
+        }
+    
+        h3 {
+            font-size: 2rem;
+        }
+    
+        .container {
+            max-width: 140rem;
+            .education-grid {
+                @include m.grid(2, 2rem);
+    
+                .education-container {
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: center;
+                    align-items: center;
+                    text-align: center;
+    
+                    border-radius: 10rem;
+                    height: 20rem;
+                    padding: 2.5rem;
+    
+                    background: linear-gradient(to right, v.$dark, v.$violet_dark);
+                    position: relative;
+                    overflow: hidden;
+    
+                    &:before {
+                        content: "";
+                        position: absolute;
+                        top: 0;
+                        left: 0;
+                        width: 100%;
+                        height: 100%;
+                        background: linear-gradient(to right, v.$violet, v.$violet_dark);
+                        opacity: 0;
+                        transition: opacity 0.9s ease;
+                    }
+    
+                    &:hover:before {
+                        opacity: 1;
+                    }
+    
+    
+                    h3,
+                    p {
+                        z-index: 2;
+                        margin: 0.5rem
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,147 @@
+[
+    {
+        "title": "Sitio Web - Bienes Raices",
+        "description": "Sitio de bienes raices HTML, SASS, Gulp, PHP, MySQL, MVC",
+        "technologies": [
+            "HTML",
+            "SASS",
+            "PHP",
+            "MySQL",
+            "MVC"
+        ],
+        "type": "personal",
+        "image": "build/img/bienesraices.jpg",
+        "codeLink": "https://github.com/nathandb7/bienesraices-mvc",
+        "projectLink": "https://mvcbienesraices.000webhostapp.com/"
+    },
+    {
+        "title": "Web - e-mercado ceibal",
+        "description": "Proyecto con HTML, CSS, JS, Bootstrap",
+        "technologies": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "Bootstrap"
+        ],
+        "type": "personal",
+        "image": "build/img/emercado-ceibal.jpg",
+        "codeLink": "https://github.com/nathandb7/emercado",
+        "projectLink": "https://emercado-jap.netlify.app/"
+    },
+    {
+        "title": "SvelteKit ToDos",
+        "description": "Proyecto con Svelte y Firebase",
+        "technologies": [
+            "Svelte"
+        ],
+        "type": "personal",
+        "image": "build/img/todos.jpg",
+        "codeLink": "https://github.com/nathandb7/sveltekit-todo",
+        "projectLink": "https://sveltekittodo.netlify.app/"
+    },
+    {
+        "title": "App - Seguimiento Pacientes Veterinaria",
+        "description": "Proyecto con React, Vite, Tailwind CSS, LocalStorage",
+        "technologies": [
+            "React",
+            "Tailwind CSS"
+        ],
+        "type": "personal",
+        "image": "build/img/citas.jpg",
+        "codeLink": "https://github.com/nathandb7/citas-react",
+        "projectLink": "https://app-pacientes-vet.netlify.app/"
+    },
+    {
+        "title": "Portfolio - Personal Website",
+        "description": "Proyecto realizado con Svelte y Tailwind CSS.",
+        "technologies": [
+            "Svelte",
+            "Tailwind CSS",
+            "JavaScript"
+        ],
+        "type": "personal",
+        "image": "build/img/portfolio.jpg",
+        "codeLink": "https://github.com/nathandb7/portfolio-svelte",
+        "projectLink": "https://portfoliosvelte.netlify.app/"
+    },
+    {
+        "title": "App - Cotización de criptomonedas",
+        "description": "Proyecto con React, Vite, Styled Components, Custom Hooks",
+        "technologies": [
+            "React"
+        ],
+        "type": "personal",
+        "image": "build/img/criptos.jpg",
+        "codeLink": "https://github.com/nathandb7/criptos-react",
+        "projectLink": "https://cripto-react-nath.netlify.app/"
+    },
+    {
+        "title": "Web - Promoción de evento",
+        "description": "Proyecto con HTML, SASS y Gulp",
+        "technologies": [
+            "HTML",
+            "SASS"
+        ],
+        "type": "personal",
+        "image": "build/img/festival.jpg",
+        "codeLink": "https://github.com/nathandb7/Web-Festival",
+        "projectLink": "https://web-eventos-1.netlify.app/"
+    },
+    {
+        "title": "App - Control de Gastos",
+        "description": "Proyecto con React, Vite, LocalStorage",
+        "technologies": [
+            "React"
+        ],
+        "type": "personal",
+        "image": "build/img/gastos.jpg",
+        "codeLink": "https://github.com/nathandb7/control-gastos-react",
+        "projectLink": "https://control-presupuesto-nath.netlify.app/"
+    },
+    {
+        "title": "Sitio Web - Frond End Store",
+        "description": "Proyecto con HTML, CSS",
+        "technologies": [
+            "HTML",
+            "CSS"
+        ],
+        "type": "personal",
+        "image": "build/img/frontendstore.jpg",
+        "codeLink": "https://github.com/nathandb7/FrontEndStore",
+        "projectLink": "https://front-end-store-nath.netlify.app/"
+    },
+    {
+        "title": "Sitio Web - Nimbus",
+        "description": "Proyecto con Wordpress",
+        "technologies": [
+            "Wordpress"
+        ],
+        "type": "cliente",
+        "image": "build/img/nimbus.jpg",
+        "codeLink": "",
+        "projectLink": "https://nimbussinlimites.com/"
+    },
+    {
+        "title": "Sitio Web - Blog Neozix",
+        "description": "Proyecto con Wordpress",
+        "technologies": [
+            "Wordpress"
+        ],
+        "type": "cliente",
+        "image": "build/img/blog.jpg",
+        "codeLink": "",
+        "projectLink": "https://neozix.com/"
+    },
+    {
+        "title": "App - Live Chat JavaScript",
+        "description": "Proyecto con JS, Express y MongoDB",
+        "technologies": [
+            "JavaScript",
+            "MongoDB"
+        ],
+        "type": "personal",
+        "image": "build/img/chat-js.jpg",
+        "codeLink": "https://github.com/nathandb7/chat-javascript",
+        "projectLink": "https://chat-javascript-r7if.onrender.com/"
+    }
+]
